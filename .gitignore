@@ -1,0 +1,13 @@
+# This folder is also a Python virtual environment, so ignore everything by
+# default and list only the files that belong in the repository.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/requirements.txt
+!/*.py
+!/*.npz
+
+# Never commit these, even if a rule above would include them
+__pycache__/
+*.pyc
